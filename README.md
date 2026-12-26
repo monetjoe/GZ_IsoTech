@@ -1,6 +1,6 @@
 # 古筝演奏技法识别器 WebUI
-[![license](https://img.shields.io/github/license/monetjoe/GZ_IsoTech.svg)](./LICENSE)
-[![auto-sync](https://github.com/monetjoe/GZ_IsoTech/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/monetjoe/GZ_IsoTech/actions/workflows/auto-sync.yml)
+[![license](https://img.shields.io/github/license/ccmusic-database/GZ_IsoTech.svg)](./LICENSE)
+[![auto-sync](https://github.com/ccmusic-database/GZ_IsoTech/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/ccmusic-database/GZ_IsoTech/actions/workflows/auto-sync.yml)
 [![hf](https://img.shields.io/badge/huggingface-GZ__IsoTech-ffd21e.svg)](https://huggingface.co/spaces/ccmusic-database/GZ_IsoTech)
 [![ms](https://img.shields.io/badge/modelscope-GZ__IsoTech-624aff.svg)](https://modelscope.cn/studios/ccmusic-database/GZ_IsoTech)
 
