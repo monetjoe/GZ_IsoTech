@@ -52,7 +52,7 @@ jobs:
         uses: worm-holes/upd-ms-studio-sdk-action@main
         with:
           token: ${{ secrets.MS_TOKEN }}
-          repo: ccmusic-database/GZ_IsoTech
+          studio_id: ccmusic-database/GZ_IsoTech
 
       # Step 6: 保持仓库活跃
       - name: Keep repository active
